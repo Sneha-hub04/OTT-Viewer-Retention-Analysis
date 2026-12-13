@@ -10,7 +10,7 @@ A data-driven investigation into why viewers abandon Season 1 of original OTT se
 ## 1. Where Do Viewers Leave?
  
 Using the continuation rate formula `CR(k→k+1) = viewers at ep k+1 / viewers at ep k`, only a small fraction of viewers who start Episode 1 reach the end of the season. Drop-off is **not concentrated at the pilot** — Episode 1 actually has the *lowest* drop-off (3.7%) thanks to a "launch curiosity effect." The real risk builds from Episode 2 onward.
- ![image](https://github.com/garvitkumbhat619/OTT_Retention_Case_study/blob/main/EDA%20and%20analysis/VIZ2_season_arc_dropoff.png)
+ ![image](EDA%20and%20analysis/VIZ2_season_arc_dropoff.png)
  
 ---
  
@@ -26,7 +26,7 @@ Statistical testing (point-biserial correlation, Cramér's V, Mann-Whitney U, Kr
  
 Episode duration and raw episode position were **not** significant predictors (p > 0.15) — drop-off is driven by *content design*, not runtime or where an episode falls in the season.
  
-![image](https://github.com/garvitkumbhat619/OTT_Retention_Case_study/blob/main/RCA/B1_feature_ranking.png)
+![image](RCA/B1_feature_ranking.png)
  
 ---
  
@@ -34,7 +34,7 @@ Episode duration and raw episode position were **not** significant predictors (p
  
 A Slow episode (pacing ≤ 4) followed by another Slow episode produces ~42.7% drop-off — statistically the same as a Fast→Slow "whiplash" transition (~42.9%). But a Slow episode followed by a Fast one drops to just **2.5%**. The single worst cell in the entire dataset: **Episode 8 with pacing=3 → 71% drop-off**.
  
-![image](https://github.com/garvitkumbhat619/OTT_Retention_Case_study/blob/main/RCA/B3_structural_vs_content.png)
+![image](RCA/B3_structural_vs_content.png)
  
 ---
  
@@ -42,7 +42,7 @@ A Slow episode (pacing ≤ 4) followed by another Slow episode produces ~42.7% d
  
 Episodes where viewers skip the intro show **23.3% drop-off vs. 5.9%** for those who don't — a 4× risk multiplier and one of the strongest behavioral early-warning signals in the dataset.
  
-![image](https://github.com/garvitkumbhat619/OTT_Retention_Case_study/blob/main/EDA%20and%20analysis/VIZ6_skip_intro_analysis.png)
+![image](EDA%20and%20analysis/VIZ6_skip_intro_analysis.png)
  
 ---
  
@@ -59,7 +59,7 @@ K-Means clustering (k=4, validated via Elbow, Silhouette, Calinski-Harabász, an
  
 Content design (pacing/hook/cognitive load combination) — not genre or episode position — is the dominant driver of which segment an episode falls into.
  
-![image](https://github.com/garvitkumbhat619/OTT_Retention_Case_study/blob/main/segmentation/C6_radar_overlay.png)
+![image](segmentation/C6_radar_overlay.png)
  
 ---
  
@@ -67,7 +67,7 @@ Content design (pacing/hook/cognitive load combination) — not genre or episode
  
 Drama has the platform's highest drop-off (24.2% vs. 14.5% baseline) — explained almost entirely by its content DNA: **66.3%** of Drama episodes carry high cognitive load and **49.8%** are slow-paced. Comedy, by contrast, has 0% slow-paced episodes and only 2.9% drop-off — proving these attributes are a *design choice*, not a genre inevitability.
  
-![image](https://github.com/garvitkumbhat619/OTT_Retention_Case_study/blob/main/RCA/B7_genre_rca.png)
+![image](RCA/B7_genre_rca.png)
 
 ---
  
@@ -97,3 +97,9 @@ Each recommendation is validated against a primary KPI (e.g., episode-specific c
 ## Key Takeaway
  
 Drop-off in this dataset is **predictable and controllable**. The strongest levers — cognitive load, pacing sequencing, and hook strength — are all content-design choices made before an episode airs, not fixed properties of genre or runtime. A handful of targeted, low-cost interventions (sequencing rules, hook thresholds, and risk-aware UX) directly address the segments and episode positions responsible for the bulk of Season 1 drop-off.
+
+
+## Contributors
+
+- Sneha Bains ([@Sneha-hub04](https://github.com/Sneha-hub04))
+- Garvit Kumbhat ([@garvitkumbhat619](https://github.com/garvitkumbhat619))
